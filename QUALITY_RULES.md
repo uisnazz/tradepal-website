@@ -55,3 +55,12 @@ Every section has to pass this before it goes out. Check at 360, 390, 720 and 14
 
 **Motion**
 17. One main movement at a time. It ends in a clean, still frame, and all of it switches off for people who turn motion off.
+
+
+## People and places
+- Footage and photos show Nigerian and African people and places only. No stock footage of foreign workers, ports or streets.
+- Stills panned as film are labelled "Real photos", never "Real footage".
+
+## Interaction
+- No drag sliders as filler. Each trade page gets a tool that shows that trade: a rate board, a clothes rail, a van, a wall.
+- One 3D count scene per trade page. The text zone stays clear of moving objects.
